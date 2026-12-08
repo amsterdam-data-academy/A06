@@ -35,7 +35,7 @@ The notebooks load their data straight from the `data` folder of this repository
 | --- | --- | --- |
 | `iris.csv` | Iris flower measurements (R. A. Fisher) | 2.4, 2.5, 2.6, 3.1, 3.2, 3.3 |
 | `ml-latest-small/movies.csv`, `ml-latest-small/ratings.csv` | MovieLens latest-small, GroupLens Research, University of Minnesota. Shared under the conditions in [data/ml-latest-small/README.md](data/ml-latest-small/README.md) | 3.1, 3.2 |
-| `open-data-amsterdam/2017-2019_wozwaarde_wijken.xlsx`, `open-data-amsterdam/2020-standgegevens-wijken.xlsx`, `open-data-amsterdam/2021-stadsdelen-huishoudenstype.xlsx`, `open-data-amsterdam/2021_stadsdelen_bevolkingsaantallen.xlsx`, `open-data-amsterdam/2021_high_impact_delicten_stadsdeel.xlsx` | Open data from the City of Amsterdam (Onderzoek en Statistiek) | 2.4, 2.4, 2.6, 2.6, 3.3 |
+| `open-data-amsterdam/2017-2019_wozwaarde_wijken.xlsx`, `open-data-amsterdam/2020-standgegevens-wijken.xlsx`, `open-data-amsterdam/2021-stadsdelen-huishoudenstype.xlsx`, `open-data-amsterdam/2021_stadsdelen_bevolkingsaantallen.xlsx`, `open-data-amsterdam/2021_high_impact_delicten_stadsdeel.xlsx` | Open data from the City of Amsterdam (Onderzoek en Statistiek) | 2.4, 2.6, 3.3 |
 
 ## For teachers
 
