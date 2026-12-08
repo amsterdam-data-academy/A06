@@ -7,6 +7,7 @@ Notebooks and datasets for the **A06 Programming with Python** course of Amsterd
 1. Click **Open in Colab** next to a notebook below. It opens in Google Colab; you only need a Google account.
 2. To keep your work, choose **File > Save a copy in Drive** in Colab. Your copy is yours to edit; the version in this repository does not change.
 3. Work through the notebook from top to bottom and run every cell in order.
+4. You may use an AI assistant (such as Gemini in Colab) while you learn. Each notebook starts with a short note on how; notebook 1.6 shows you how to do it well.
 
 ## Notebooks
 
@@ -17,6 +18,8 @@ Notebooks and datasets for the **A06 Programming with Python** course of Amsterd
 | Module 1 | [1.3-conditions-loops-and-functions](module-1/1.3-conditions-loops-and-functions.ipynb) | [Open in Colab](https://colab.research.google.com/github/amsterdam-data-academy/A06/blob/main/module-1/1.3-conditions-loops-and-functions.ipynb) |
 | Module 1 | [1.4-assignments](module-1/1.4-assignments.ipynb) | [Open in Colab](https://colab.research.google.com/github/amsterdam-data-academy/A06/blob/main/module-1/1.4-assignments.ipynb) |
 | Module 1 | [1.5-advanced-assignments](module-1/1.5-advanced-assignments.ipynb) | [Open in Colab](https://colab.research.google.com/github/amsterdam-data-academy/A06/blob/main/module-1/1.5-advanced-assignments.ipynb) |
+| Module 1 | [1.6-coding-with-an-ai-assistant](module-1/1.6-coding-with-an-ai-assistant.ipynb) | [Open in Colab](https://colab.research.google.com/github/amsterdam-data-academy/A06/blob/main/module-1/1.6-coding-with-an-ai-assistant.ipynb) |
+| Module 1 | [1.7-debugging-and-error-handling](module-1/1.7-debugging-and-error-handling.ipynb) | [Open in Colab](https://colab.research.google.com/github/amsterdam-data-academy/A06/blob/main/module-1/1.7-debugging-and-error-handling.ipynb) |
 | Module 2 | [2.1-libraries-and-numpy](module-2/2.1-libraries-and-numpy.ipynb) | [Open in Colab](https://colab.research.google.com/github/amsterdam-data-academy/A06/blob/main/module-2/2.1-libraries-and-numpy.ipynb) |
 | Module 2 | [2.2-pandas-series](module-2/2.2-pandas-series.ipynb) | [Open in Colab](https://colab.research.google.com/github/amsterdam-data-academy/A06/blob/main/module-2/2.2-pandas-series.ipynb) |
 | Module 2 | [2.3-dataframes](module-2/2.3-dataframes.ipynb) | [Open in Colab](https://colab.research.google.com/github/amsterdam-data-academy/A06/blob/main/module-2/2.3-dataframes.ipynb) |
